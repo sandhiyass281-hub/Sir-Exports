@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIR Exports</title>
+
+    
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+          <style>
+          * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #0b3c5d;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url("https://images.unsplash.com/photo-1605902711622-cfb43c44367f?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 70px;
+}
+
+.hero-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 420px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.2);
+}
+
+.hero-card h1 {
+    color: #0b3c5d;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background: #0b3c5d;
+    color: #fff;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section.light {
+    background: #fff;
+}
+
+.section h2 {
+    margin-bottom: 25px;
+    color: #0b3c5d;
+}
+
+/* CARDS */
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.1);
+}
+
+.card i {
+    font-size: 30px;
+    color: #0b3c5d;
+    margin-bottom: 10px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about-card, .contact-card {
+    max-width: 800px;
+    margin: auto;
+}
+
+.review p {
+    font-style: italic;
+}
+
+/* FOOTER */
+footer {
+    background: #0b3c5d;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: #0b3c5d;
+        flex-direction: column;
+        width: 200px;
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">SIR Exports</div>
+
+    <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <div class="hero-card">
+        <h1>Welcome to SIR Exports</h1>
+        <p>Trusted Export Partner Delivering Quality Products Worldwide</p>
+        <a href="#contact" class="btn">Contact Us</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About SIR Exports</h2>
+
+    <div class="card about-card">
+        <p>
+            <strong>SIR Exports</strong> is a reputed export company based in
+            specializing in high-quality
+            agricultural products and general exports.
+        </p>
+
+        <p>
+            We focus on international standards, timely delivery, and long-term
+            business relationships. Our mission is to provide reliable export
+            solutions with competitive pricing and consistent quality.
+        </p>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section light">
+    <h2>Our Services</h2>
+
+    <div class="card-grid">
+        <div class="card">
+            <i class="fas fa-seedling"></i>
+            <h3>Agricultural Exports</h3>
+            <p>Fresh and processed agro products sourced directly from farmers.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-box-open"></i>
+            <h3>Product Packaging</h3>
+            <p>Safe, hygienic, and export-standard packaging solutions.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-ship"></i>
+            <h3>Logistics Support</h3>
+            <p>End-to-end shipping and export documentation assistance.</p>
+        </div>
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section">
+    <h2>Client Reviews</h2>
+
+    <div class="card-grid">
+        <div class="card review">
+            <p>"Excellent quality and timely delivery. Highly recommended!"</p>
+            <h4>– International Buyer</h4>
+        </div>
+
+        <div class="card review">
+            <p>"Very professional export services with great support."</p>
+            <h4>– Trading Partner</h4>
+        </div>
+
+        <div class="card review">
+            <p>"Reliable exporter with consistent product standards."</p>
+            <h4>– Overseas Client</h4>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section light">
+    <h2>Contact Us</h2>
+
+    <div class="card contact-card">
+        <p><i class="fas fa-location-dot"></i> Thanjavur</p>
+        <p><i class="fas fa-phone"></i> +91 7904517344</p>
+        <p><i class="fas fa-envelope"></i> sirexports@email.com</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 SIR Exports. All Rights Reserved.
+</footer>
+
+<script>const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+    menuToggle.querySelector("i").classList.toggle("fa-bars");
+    menuToggle.querySelector("i").classList.toggle("fa-times");
+});
+
+/* Close menu on link click (mobile) */
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuToggle.querySelector("i").classList.add("fa-bars");
+        menuToggle.querySelector("i").classList.remove("fa-times");
+    });
+});
+</script>
+</body>
+</html>
